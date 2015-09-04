@@ -10,3 +10,4 @@
   - ["целая часть" и "дробная часть" как разрывные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - [ранее встречавшиеся нам разрывные функции: y = 1/x, y = (x<sup>2</sup> + 4x + 3)/(x+1)](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - [функция y = sgn(x)](https://github.com/shnt/structure/wiki/functions-2:-contents)
+  - [построить y = 1/(x<sup>2</sup> - 1) как задача](https://github.com/shnt/structure/wiki/functions-2:-contents)
