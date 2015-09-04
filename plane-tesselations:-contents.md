@@ -1,4 +1,4 @@
-* [Что означает "замостить плоскость". Простейшие (визуализированные) примеры](https://github.com/shnt/structure/wiki/plane-tesselations:-contents)
+* [Что означает "замостить плоскость". Простейшие примеры (визуализация)](https://github.com/shnt/structure/wiki/plane-tesselations:-contents)
 * [Замощения треугольниками](https://github.com/shnt/structure/wiki/plane-tesselations:-contents)
   - [равносторонним треугольником](https://github.com/shnt/structure/wiki/plane-tesselations:-contents)
   - [произвольным треугольником как задача](https://github.com/shnt/structure/wiki/plane-tesselations:-contents)
