@@ -1,7 +1,9 @@
 * [Кусочно-линейные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - [где встречаются в реальной жизни](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - [ранее встречавшаяся нам кусочно-линейная функция: y = |x|](https://github.com/shnt/structure/wiki/functions-2:-contents)
-  - [новые кусочно-линейные функции: "целая часть", "дробная часть"](https://github.com/shnt/structure/wiki/functions-2:-contents)
+  - [новые кусочно-линейные функции: "целая часть", "дробная часть"]
+(https://github.com/shnt/structure/wiki/functions-2:-contents)
+    - [график функции "целая часть" приводится и разбирается; график функции "дробная часть" предлагается построить самостоятельно](https://github.com/shnt/structure/wiki/functions-2:-contents)
 * [Кусочно-заданные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
 * [Примеры разрывных функций](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - ["целая часть" и "дробная часть" как разрывные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
