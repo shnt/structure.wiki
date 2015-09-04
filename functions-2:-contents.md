@@ -5,6 +5,7 @@
     - [график функции "целая часть" приводится и разбирается](https://github.com/shnt/structure/wiki/functions-2:-contents)
     - [график функции "дробная часть" предлагается построить самостоятельно](https://github.com/shnt/structure/wiki/functions-2:-contents)
 * [Кусочно-заданные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
+  - ["ушки зайца" на прямой y=2 как задача](https://github.com/shnt/structure/wiki/functions-2:-contents)
 * [Примеры разрывных функций](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - ["целая часть" и "дробная часть" как разрывные функции](https://github.com/shnt/structure/wiki/functions-2:-contents)
   - [ранее встречавшиеся нам разрывные функции: y = 1/x, y = (x<sup>2</sup> + 4x + 3)/(x+1)](https://github.com/shnt/structure/wiki/functions-2:-contents)
