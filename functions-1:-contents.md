@@ -9,7 +9,7 @@
   - [y = sqrt(x+2), y = sqrt(x) + 2, y = sqrt(x-2), y = sqrt(x) - 2](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [y = (x+2)<sup>2</sup>, y = x<sup>2</sup> + 2, y = (x-2)<sup>2</sup>, y = x<sup>2</sup> - 2](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [y = 1/x](https://github.com/shnt/structure/wiki/functions-1:-contents)
-  - [y = 1/(x+2)](https://github.com/shnt/structure/wiki/functions-1:-contents)
+  - [y = 1/(x-2) + 1](https://github.com/shnt/structure/wiki/functions-1:-contents)
 * [Рассказываю, как выглядят все линейные функции](https://github.com/shnt/structure/wiki/functions-1:-contents)
 * [Рассказываю, как выглядят все квадратичные функции](https://github.com/shnt/structure/wiki/functions-1:-contents)
 * [Рассказываю, что прибавление константы просто поднимает/опускает график функции на эту константу](https://github.com/shnt/structure/wiki/functions-1:-contents)
