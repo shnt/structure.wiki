@@ -1,7 +1,7 @@
 * [Привет! В жизни очень часто встречаются графики функций](https://github.com/shnt/structure/wiki/functions-1:-contents)
 * [Объясняю сначала что такое функция, потом что такое график](https://github.com/shnt/structure/wiki/functions-1:-contents)
 * [Рисуем по точкам функцию y = x - 3](https://github.com/shnt/structure/wiki/functions-1:-contents)
-* [Куча задач:](https://github.com/shnt/structure/wiki/functions-1:-contents)
+* [Куча задач на построение графиков:](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [y = x + 2, y = 4 - x, y = 2x, y = (1/4)*x, y = 2x + 3, y = -2x - 5](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [y = x<sup>2</sup>, y = x<sup>2</sup> + 3, y = x<sup>2</sup> - 4, y = -x<sup>2</sup>, y = x<sup>2</sup> - 4x + 3](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [y = x<sup>3</sup>, y = sqrt(x), y = |x|](https://github.com/shnt/structure/wiki/functions-1:-contents)
