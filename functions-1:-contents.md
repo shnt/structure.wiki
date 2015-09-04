@@ -19,5 +19,5 @@
   - [Построить графики: y = 2, y = 2 - 0.1x, y = 2x<sup>2</sup>, y = (1/2)x<sup>2</sup>, y = 8x - 2x<sup>2</sup>, y = (x<sup>2</sup> + 4x + 3)/(x+1), y = x<sup>3</sup> + 1](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [Построить графики: y = x<sup>3</sup>, y = x<sup>5</sup>, y = x<sup>4</sup>, y = x<sup>6</sup>, y = (1-x<sup>2</sup>)(2+x), y = x<sup>2</sup> - x<sup>4</sup>](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [Построить графики: y = sqrt(3)(x), y = sqrt(5)(x), y = sqrt(4)(x), y = sqrt(6)(x)](https://github.com/shnt/structure/wiki/functions-1:-contents)
-  - [Построить графики: y = (1-x)/(1+x), y = (3x+2)/(2x-3), y = x<sup>2</sup> + 1/x](https://github.com/shnt/structure/wiki/functions-1:-contents)
+  - [Построить графики: y = (1-x)/(1+x), y = -1 + 2/(1+x), y = (3x+2)/(2x-3), y = 1.5 + 6.5/(2x-3), y = x<sup>2</sup> + 1/x](https://github.com/shnt/structure/wiki/functions-1:-contents)
   - [Построить графики: y = 1/(1+x<sup>2</sup>), y = 2x/(1+x<sup>2</sup>), y = 1 + 2<sup>-x</sup> (x-1)](https://github.com/shnt/structure/wiki/functions-1:-contents)
