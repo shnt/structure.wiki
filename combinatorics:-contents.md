@@ -1,5 +1,6 @@
 * [Комбинаторика — наука о комбинациях](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [на вершину горы ведут 5 дорог; сколькими способами ты можешь подняться на гору и спуститься с неё? а если спуск и подъём происходят по разным путям?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+* [Правило умножения](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколько существует четырёхзначных чисел, записанных нечётными цифрами?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколько существует четырёхзначных чисел, в которых есть ровно одна цифра 7?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколько существует четырёхзначных чисел, не содержащих цифр 4, 5 и 9?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
@@ -7,6 +8,7 @@
   - [сколько существует четырёхзначных чисел, в которых точно есть
 цифра 2 (может быть, и не одна)?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [твой недруг принял участие в лотерее “Спортлото 5 из 36”. Сколько существует способов зачеркнуть 5 номеров?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+* [Делители](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколько делителей имеет число 198?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколько делителей имеет число 2<sup>4</sup> 3<sup>5</sup> 5<sup>6</sup>?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [(задача) Сколько делителей имеет число 5000?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
@@ -16,7 +18,7 @@
 
 * [Бином Ньютона, треугольник Паскаля](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [пользуясь треугольником Паскаля, вычисли строку C<sup>k</sup><sub>5</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
-  - [сколькими способами можно переставить буквы слова “АБРАКАДАБРА”? Сколькими способами можно переставить буквы слова “АВАДА КЕДАВРА”?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+  - [сколькими способами можно переставить буквы слова “АБРАКАДАБРА”? сколькими способами можно переставить буквы слова “АВАДА КЕДАВРА”?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [парк имеет схему, показанную на рисунке...](https://github.com/shnt/structure/wiki/combinatorics:-contents)
 
 * ["Сложные задачи"](https://github.com/shnt/structure/wiki/combinatorics:-contents)
