@@ -11,7 +11,9 @@
   - [Сколько делителей имеет число 2<sup>4</sup> 3<sup>5</sup> 5<sup>6</sup>?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [(задача) Сколько делителей имеет число 5000?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [(задача) Сколько делителей имеет число 6930?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+
 * [Свойства биномиальных коэффициентов: вычисление C<sup>0</sup><sub>n</sub>, C<sup>1</sup><sub>n</sub>, C<sup>2</sup><sub>n</sub>, доказательство C<sup>k</sup><sub>n</sub> = C<sup>n-k</sup><sub>n</sub>, доказательство C<sup>k</sup><sub>n</sub> = C<sup>k-1</sup><sub>n-1</sub> + C<sup>k</sup><sub>n-1</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+
 * [Бином Ньютона, треугольник Паскаля](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [Пользуясь треугольником Паскаля, вычисли строку C<sup>k</sup><sub>5</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [Сколькими способами можно переставить буквы слова “АБРАКАДАБРА”? Сколькими способами можно переставить буквы слова “АВАДА КЕДАВРА”?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
@@ -22,8 +24,6 @@
 для полёта в космос?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [В киоске есть “Milka”, “Alpen Gold”, “RitterSport”, “KitKat”. Сколькими способами можно приобрести 7 шоколадок для полёта в космос?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [Сколькими способами можно разбить 25 человек на команды по 10, 8 и 7 человек, выбрав в каждой из них капитана для полёта в космос?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
-
-
 
 * ["Сложные задачи"](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [Сколькими способами на шахматной доске можно расставить 8 ладей так, чтобы они не били друг друга?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
