@@ -18,6 +18,7 @@
 * [Что называется числом сочетаний](https://github.com/shnt/structure/wiki/combinatorics:-contents)
 * [Явная формула для числа сочетаний](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [твой недруг принял участие в лотерее “Спортлото 5 из 36”; сколько существует способов зачеркнуть 5 номеров?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+* [Вычисляем C<sup>3</sup><sub>10</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
 * [Свойства биномиальных коэффициентов: вычисление C<sup>0</sup><sub>n</sub>, C<sup>1</sup><sub>n</sub>, C<sup>2</sup><sub>n</sub>, доказательство C<sup>k</sup><sub>n</sub> = C<sup>n-k</sup><sub>n</sub>, доказательство C<sup>k</sup><sub>n</sub> = C<sup>k-1</sup><sub>n-1</sub> + C<sup>k</sup><sub>n-1</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
 * [Бином Ньютона, треугольник Паскаля](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [пользуясь треугольником Паскаля, вычисли строку C<sup>k</sup><sub>5</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
