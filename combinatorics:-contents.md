@@ -27,7 +27,7 @@
 * [Бином Ньютона, треугольник Паскаля](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [пользуясь треугольником Паскаля, вычисли строку C<sup>k</sup><sub>5</sub>](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [сколькими способами можно переставить буквы слова “АБРАКАДАБРА”? сколькими способами можно переставить буквы слова “АВАДА КЕДАВРА”?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
-  - [парк имеет схему, показанную на рисунке...](https://github.com/shnt/structure/wiki/combinatorics:-contents)
+  - [парк имеет схему, показанную на рисунке; сколькими способами можно добраться из пункта А в пункт B?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
 * ["Сложные задачи"](https://github.com/shnt/structure/wiki/combinatorics:-contents)
   - [в классе 12 девушек и 15 юношей. Сколькими способами из них можно выбрать 4 пары
 для полёта в космос?](https://github.com/shnt/structure/wiki/combinatorics:-contents)
